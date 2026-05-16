@@ -1,8 +1,8 @@
 {
-  "version": "1.0",
+  "version": "2.0",
   "features": {
-    "language_selection": false,
-    "logging": false,
-    "show_timestamp": false
+    "language_selection": true,
+    "logging": true,
+    "show_timestamp": true
   }
 }
