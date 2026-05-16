@@ -23,13 +23,13 @@ Se combinaron **dos estrategias** del laboratorio:
 El repositorio usa el siguiente modelo de ramas:
 
 ```
-master
+main
 ├── release/v1.0    ← versión estable básica
 ├── release/v2.0    ← versión estable con mejoras (rama activa)
 └── feature/multi-idioma  ← feature branch (ya integrada)
 ```
 
-- `master`: rama principal, refleja el estado más reciente.
+- `main`: rama principal, refleja el estado más reciente.
 - `release/v1.0`: rama de mantenimiento de la versión 1.0.
 - `release/v2.0`: rama de release activa con las nuevas funcionalidades.
 - `feature/multi-idioma`: rama de característica donde se desarrolló el soporte multilingüe antes de ser integrada a master.
@@ -81,13 +81,13 @@ El mismo `app.py` ejecuta ambas versiones: si los flags están desactivados, la 
 ## 4. Flujo de Release
 
 ```
-feature/multi-idioma  →  master  →  release/v2.0
-                                         ↑
-                         release/v1.0 (rama de soporte paralela)
+feature/multi-idioma  →  main  →  release/v2.0
+                                       ↑
+                       release/v1.0 (rama de soporte paralela)
 ```
 
 1. El desarrollo de nuevas características ocurre en ramas `feature/`.
-2. Una vez lista, la feature se integra a `master`.
+2. Una vez lista, la feature se integra a `main`.
 3. Se crea una rama `release/vX.Y` desde `master` como snapshot estable.
 4. La rama `release/v1.0` se mantiene en paralelo para soporte o hotfixes.
 
@@ -98,5 +98,5 @@ feature/multi-idioma  →  master  →  release/v2.0
 - Historial de commits:
   - `3ac6adf` – *versión 1.0: saludo básico en español* (base de `release/v1.0`)
   - `06aa595` – *v2.0: habilitar selección de idioma, logging y timestamp*
-- Ramas activas: `master`, `release/v1.0`, `release/v2.0`, `feature/multi-idioma`
+- Ramas activas: `main`, `release/v1.0`, `release/v2.0`, `feature/multi-idioma`
 - Archivo de flags: `config.json` (diferente por rama)
