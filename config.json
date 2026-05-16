@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "features": {
+    "language_selection": false,
+    "logging": false,
+    "show_timestamp": false
+  }
+}
